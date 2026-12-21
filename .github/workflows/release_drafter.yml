@@ -11,6 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Release Drafter
-        uses: release-drafter/release-drafter@34d80673e067bdc0c24568d3af899c216adcfaa9
+        uses: release-drafter/release-drafter@219950ee989b0cc9e6515de35a006bb6686309b7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
